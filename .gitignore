@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Attendance records (generated at runtime)
+attendance/attendance.csv
+
+# Dataset (generated at runtime)
+dataset/
+
+# Attendance records (generated at runtime)
+attendance/
+
+# Logs
+*.log
+
+# Torch cache (optional)
+*.pt~
+
+# Jupyter
+.ipynb_checkpoints/
