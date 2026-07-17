@@ -90,7 +90,7 @@ FaceRecognitionAttendanceSystem/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FaceRecognitionAttendanceSystem.git
+git clone https://github.com/PAVAN-TEJA-KAMINENI/Face-attendance-system
 
 cd FaceRecognitionAttendanceSystem
 ```
